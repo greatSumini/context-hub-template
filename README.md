@@ -85,40 +85,9 @@ SessionStart hook(`.claude/hooks/sync-agents-md.sh`)이 세션 시작마다 `AGE
 
 ## 시작하기
 
-### Prerequisites
+세팅은 직접 파일을 만지지 않고 **Claude Code에 프롬프트 한 덩어리만 붙여넣으면** 끝납니다.
 
-- [Claude Code](https://claude.com/product/claude-code) (CLI 또는 IDE)
-- Python 3.9+
-- `gh` CLI (PR skill을 쓰려면)
-
-### Setup
-
-1. 이 저장소를 fork하거나 템플릿으로 만들어 새 저장소를 만듭니다.
-
-   ```bash
-   git clone https://github.com/{your-username}/context-hub.git
-   cd context-hub
-   ```
-
-2. 자신의 정보를 채웁니다.
-
-   ```bash
-   cp AGENTS.local.md.example AGENTS.local.md
-   # 현재 사용자 이름·id를 수정
-   ```
-
-   `org-info/crew.json`, `org-info/company.json`도 본인 정보로 갱신하세요.
-   `projects/example-newsletter/`는 예시이므로 필요 없다면 삭제합니다.
-
-3. Claude Code 세션을 시작하면 SessionStart hook이 `CLAUDE.md`를 자동 생성합니다.
-
-   ```bash
-   claude
-   ```
-
-4. (선택) Discord 알림이 필요하면 `/discord-api` skill 안내에 따라 Bot Token을 등록합니다.
-
-> 정보 채우는 절차와 첫 사용법은 [QUICK-START.md](./QUICK-START.md)에서 더 자세히 다룹니다.
+전체 절차(템플릿 복제 → 에이전트 프롬프트 → 첫 skill 사용 → 커스터마이즈)는 [SETUP.md](./SETUP.md) 참고.
 
 ---
 
