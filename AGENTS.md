@@ -39,7 +39,6 @@
   - `origins/`: 프로젝트의 출발점(inquiry 등) symref 포인터
 - `one-time-projects/{project_id}/`: 일회성 프로젝트 (단발 이벤트, 외부 강연 등)
 - `principles/`: 의사결정 기준 문서. 작업 시 참조
-- `system/`: context-hub 자체의 시스템/이슈 기록
 - `prompts/`: 재사용 가능한 프롬프트 보관
 - `scripts/`: 운영용 스크립트 모음
 
@@ -74,8 +73,6 @@
 
 - `/new-project`: 새 프로젝트 디렉토리 + AGENTS.md 생성, crew DRI 업데이트
 - `/commit`: 프로젝트 컨벤션을 따르는 한국어 커밋 생성
-- `/member-activity`: 특정 멤버의 기간별 활동 조회 (frontmatter 기반)
-- `/discord-api`: Discord Bot으로 채널 메시지 전송
 
 ## Skill 생성 규칙
 

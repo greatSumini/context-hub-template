@@ -11,4 +11,3 @@
 ## 사용 패턴
 
 - 새 멤버 합류 시 `crew.json`에 항목 추가 → `/new-project` 등 skill이 DRI로 인식.
-- `member-activity` skill이 `crew.json`의 `aliases`를 이용해 한국어 이름 → id 매칭.

@@ -105,14 +105,6 @@ setup이 끝났으면 핵심 skill을 한 번씩 돌려봅니다.
 
 → `projects/newsletter-contents/` 디렉토리, `AGENTS.md`, `crew.json`의 DRI 등록까지 자동.
 
-### 이번주에 누가 뭘 했는지 확인
-
-```
-/member-activity {본인 이름} 이번주
-```
-
-→ 모든 문서의 frontmatter를 스캔해 프로젝트별로 정리.
-
 ### 변경사항을 한국어 컨벤션으로 커밋
 
 ```
@@ -120,14 +112,6 @@ setup이 끝났으면 핵심 skill을 한 번씩 돌려봅니다.
 ```
 
 → `feat:`, `docs:`, `skills:`, `data:` 등 prefix 규칙으로 한국어 커밋 생성.
-
-### Discord 채널에 메시지 보내기
-
-```
-/discord-api makers 채널에 "오늘 진행상황" 보내줘
-```
-
-→ 최초 1회만 Bot Token 등록 안내. 이후엔 채널명만으로 동작.
 
 ---
 
@@ -145,7 +129,7 @@ setup이 끝났으면 핵심 skill을 한 번씩 돌려봅니다.
 
 ### 5-2. 문서 frontmatter 채우기
 
-모든 마크다운 문서 첫머리에 다음 형식을 넣어두면, `/member-activity` 같은 skill이 정확히 찾아냅니다.
+모든 마크다운 문서 첫머리에 다음 형식을 넣어두면, 누가 언제 무엇을 작성했는지 정확히 찾아낼 수 있습니다.
 
 ```yaml
 ---
@@ -176,7 +160,6 @@ setup이 끝났으면 핵심 skill을 한 번씩 돌려봅니다.
 | `meeting-logs/` | 전사적 회의록 (프로젝트 회의는 각 프로젝트 폴더 안에) |
 | `logs/inquiries/` | 외부 문의 기록. 프로젝트로 발전하면 `projects/{id}/origins/`에 포인터 |
 | `principles/` | 의사결정 기준 문서 |
-| `system/issues/` | context-hub 자체의 이슈 트래커 |
 | `.claude/skills/` | 자동화 skill 모음 |
 | `.claude/hooks/` | SessionStart·PreToolUse 시 실행되는 스크립트 |
 
