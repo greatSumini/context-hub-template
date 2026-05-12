@@ -54,7 +54,7 @@ Split commits by purpose. Each commit should represent one feature, or logical c
 **Example:** You created a new skill and also updated `crew.json` — that's two commits:
 
 ```
-skills(member-activity): skill 추가
+skills(new-project): skill 추가
 data: joohyeonwoo member 추가
 ```
 
