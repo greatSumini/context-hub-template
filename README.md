@@ -10,6 +10,18 @@
 
 ---
 
+## 시작하기
+
+다음 프롬프트를 Claude Code, Codex 등 에이전트에 입력하세요.
+
+```txt
+아래 문서를 참고해서 context-hub 세팅해주세요.
+
+https://github.com/greatSumini/context-hub-template/blob/main/SETUP.md
+```
+
+---
+
 ## 무엇이 들어 있나요
 
 ```
@@ -83,23 +95,15 @@ SessionStart hook(`.claude/hooks/sync-agents-md.sh`)이 세션 시작마다 `AGE
 
 ---
 
-## 시작하기
-
-세팅은 직접 파일을 만지지 않고 **Claude Code에 프롬프트 한 덩어리만 붙여넣으면** 끝납니다.
-
-전체 절차(템플릿 복제 → 에이전트 프롬프트 → 첫 skill 사용 → 커스터마이즈)는 [SETUP.md](./SETUP.md) 참고.
-
----
-
 ## 기본 사용 패턴
 
-| 하고 싶은 일 | 입력 |
-|---|---|
-| 새 프로젝트 시작 | `/new-project {설명}, 담당자 {이름}` |
-| 누가 무엇을 했는지 확인 | `/member-activity {이름} {기간}` |
-| 변경사항 커밋 | `/commit` |
-| 변경사항을 PR로 | `/pr` |
-| Discord 채널에 메시지 | `/discord-api` |
+| 하고 싶은 일            | 입력                                 |
+| ----------------------- | ------------------------------------ |
+| 새 프로젝트 시작        | `/new-project {설명}, 담당자 {이름}` |
+| 누가 무엇을 했는지 확인 | `/member-activity {이름} {기간}`     |
+| 변경사항 커밋           | `/commit`                            |
+| 변경사항을 PR로         | `/pr`                                |
+| Discord 채널에 메시지   | `/discord-api`                       |
 
 ---
 
