@@ -1,0 +1,15 @@
+{
+  "name": "회사명",
+  "nameEn": "Company Name",
+  "representative": "대표자명",
+  "businessRegistrationNumber": "000-00-00000",
+  "foundedAt": "YYYY-MM-DD",
+  "address": "사업장 주소",
+  "businessType": "업태",
+  "businessItem": "종목",
+  "bankAccount": {
+    "bank": "은행명",
+    "accountNumber": "계좌번호",
+    "accountHolder": "예금주"
+  }
+}
