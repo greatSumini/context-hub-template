@@ -118,6 +118,8 @@ SessionStart hook(`.claude/hooks/sync-agents-md.sh`)이 세션 시작마다 `AGE
 
 4. (선택) Discord 알림이 필요하면 `/discord-api` skill 안내에 따라 Bot Token을 등록합니다.
 
+> 정보 채우는 절차와 첫 사용법은 [QUICK-START.md](./QUICK-START.md)에서 더 자세히 다룹니다.
+
 ---
 
 ## 기본 사용 패턴
