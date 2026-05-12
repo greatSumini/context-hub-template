@@ -1,0 +1,39 @@
+# Runtime artifacts
+__pycache__/
+.venv/
+node_modules/
+.DS_Store
+npm-debug.log
+yarn-error.log
+yarn-debug.log
+nohup.out
+
+# Secrets
+.env
+.env.local
+
+# Local (personal) overrides — not shared across team
+**/*.local.md
+.claude/settings.local.json
+
+# CLAUDE.md / CLAUDE.local.md — hook이 AGENTS.md 기반으로 자동생성
+**/CLAUDE.md
+**/CLAUDE.local.md
+
+# Claude Code ephemeral — agent worktrees, local skills, eval workspaces
+.claude/worktrees/
+.claude/skills/local-*/
+.claude/skills/*-workspace/
+.claude/scheduled_tasks.lock
+
+# Skill-local credentials & caches
+.claude/skills/*/data/token.txt
+.claude/skills/*/data/channels.json
+
+# Downloaded media (large binaries)
+youtube-videos/
+
+# Voice/audio recordings (large; keep local only, transcripts are committed)
+*.m4a
+*.mp3
+*.wav
