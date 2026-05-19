@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "updated_at": "2026-05-07T10:32:00+09:00",
+  "always_inbox": [
+    {
+      "from": "noreply@supabase.com",
+      "subject_contains": "security vulnerabilities detected",
+      "reason": "Supabase Critical 보안 취약점 알림 — 즉각 조치 필요. 자동 분류 금지.",
+      "added_at": "2026-05-06",
+      "added_by": "choesumin"
+    }
+  ],
+  "ignore": [
+    {
+      "from": "no-reply@accounts.google.com",
+      "subject_contains": "Security alert",
+      "reason": "Google 자동 보안 알림 — Discord 알림 불필요. 사용자가 직접 확인 관리.",
+      "added_at": "2026-05-06",
+      "added_by": "choesumin"
+    },
+    {
+      "from": "admin@wishket.com",
+      "reason": "위시켓 프로젝트 매칭 알림 — 관심 없음. 알림 전체 무시.",
+      "added_at": "2026-05-07",
+      "added_by": "choesumin"
+    }
+  ],
+  "auto_classify": [
+    {
+      "from": "no-reply@accounts.google.com",
+      "classification": "informational",
+      "reason": "Google 자동 보안 알림 — 정보성. 사용자가 직접 조치한 경우이므로 알림 불필요.",
+      "added_at": "2026-05-06",
+      "added_by": "choesumin"
+    }
+  ]
+}
